@@ -3,59 +3,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TagRigger - Professional Tag Management</title>
+    <title>TagRigger - Hashtag Organizer for Windows</title>
+    <meta name="description" content="TagRigger is a lightweight Windows app to organize, copy and randomize your hashtags in reusable sets. Free on Microsoft Store, PRO lifetime license for $4.99.">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TagRigger">
+    <meta property="og:title" content="TagRigger - Hashtag Organizer for Windows">
+    <meta property="og:description" content="Organize, copy and randomize your hashtags in reusable sets. Free on Microsoft Store.">
+    <meta property="og:url" content="https://tagrigger.com/">
+    <meta property="og:image" content="https://tagrigger.com/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://get.microsoft.com/badge/ms-store-badge.bundled.js"></script>
 </head>
 <body>
 
-    <header>
+    <header class="hero">
+        <img src="img/logo-128.png" alt="" class="hero-logo" width="64" height="64">
         <h1>TagRigger</h1>
-        <p class="subtitle">Organize, filter, and manage your hashtags with ease.<br> 
-            Compatible with Microsoft Store.</p>
+        <p class="subtitle">Organize, copy and randomize your hashtags in reusable sets.<br>
+            A lightweight Windows app for creators and marketers.</p>
+        <div class="store-badge">
+            <ms-store-badge productid="9NPW7ZX4FCNW" theme="light" size="large" animation="on" window-mode="direct">
+                <a href="https://apps.microsoft.com/detail/9NPW7ZX4FCNW" class="btn btn-inline">Get it from Microsoft Store</a>
+            </ms-store-badge>
+        </div>
     </header>
 
-    <div class="container">
-        <div class="pricing">
+    <main>
+        <section class="screens" aria-label="Screenshots">
+            <figure class="screen screen-wide">
+                <img src="img/screen-main.webp" alt="TagRigger main window with a hashtag set" width="1280" height="720">
+                <figcaption>Keep every topic in its own tag set — up to 30 hashtags each.</figcaption>
+            </figure>
+            <figure class="screen">
+                <img src="img/screen-select.webp" alt="Several hashtags selected for copying or deleting" width="1280" height="720" loading="lazy">
+                <figcaption>Select several tags to copy or delete them at once.</figcaption>
+            </figure>
+            <figure class="screen">
+                <img src="img/screen-settings.webp" alt="Settings window with copy formats and random count" width="1280" height="720" loading="lazy">
+                <figcaption>Copy in different formats and set how many random tags to pick.</figcaption>
+            </figure>
+        </section>
+
+        <section class="features-grid" aria-label="Features">
+            <div class="feature"><h3>🔀 Random pick</h3><p>Copy a random selection of tags from a set, so your posts don't repeat the same hashtags.</p></div>
+            <div class="feature"><h3>⛔ Banned tags</h3><p>A built-in list of banned hashtags helps you keep risky tags out of your posts.</p></div>
+            <div class="feature"><h3>💾 Import &amp; export</h3><p>Back up all your sets to a single file and restore them on another PC.</p></div>
+            <div class="feature"><h3>🔒 Private by design</h3><p>Everything stays on your computer. No account, no tracking.</p></div>
+        </section>
+
+        <section class="pricing" aria-label="Pricing">
             <div class="card">
                 <h3>Free</h3>
                 <div class="price">$0</div>
-                <p>Perfect for basic tag organization.</p>
+                <p>Everything you need to get started.</p>
                 <ul class="features">
-                    <li>Create basic tag sets</li>
-                    <li>Edit and manage tags</li>
-                    <li>Standard export options</li>
-                    <li>Privacy-first (No data collection)</li>
+                    <li>Up to 4 tag sets</li>
+                    <li>Up to 30 tags per set</li>
+                    <li>Copy all, selected or random tags</li>
+                    <li>Bulk select and delete</li>
+                    <li>Built-in banned tags list</li>
+                    <li>Import &amp; export backup</li>
                 </ul>
-                <a href="#" class="btn btn-outline">Download for Windows</a>
+                <a href="https://apps.microsoft.com/detail/9NPW7ZX4FCNW" class="btn btn-outline">Download from Microsoft Store</a>
             </div>
 
-            <div class="card">
+            <div class="card card-pro">
                 <h3>PRO Lifetime</h3>
                 <div class="price">$4.99</div>
-                <p>For power users and professionals.</p>
+                <p>One-time payment. Everything in Free, plus:</p>
                 <ul class="features">
                     <li>Unlimited tag sets</li>
-                    <li>Advanced export functionalities</li>
-                    <li>Lifetime license key</li>
+                    <li>4 extra copy formats: Column, Comma, 5 Dots, Merged</li>
+                    <li>Sort tags by Newest or Oldest</li>
+                    <li>QR code to send tags to your phone</li>
+                    <li>Quick Instagram hashtag lookup</li>
+                    <li>Edit the banned tags list</li>
                     <li>Priority email support</li>
                 </ul>
-<a href="https://store.payproglobal.com/checkout?products[1][id]=131465" class="btn">Get PRO License</a>
+                <a href="https://store.payproglobal.com/checkout?products[1][id]=131465" class="btn">Get PRO License</a>
             </div>
-        </div>
-    </div>
+        </section>
 
-    <div class="faq-section">
-        
-        <div class="faq-item">
-            <h4>What is the difference between FREE and PRO?</h4>
-            <p>The FREE version allows you to test the core features of TagRigger and manage a limited number of tag sets. The PRO license removes all limits, unlocks mass-editing bulk actions, and provides priority support. We highly recommend trying the FREE version first to ensure it perfectly fits your workflow before upgrading.</p>
-        </div>
-    </div>
+        <section class="faq-section" aria-label="FAQ">
+            <h2>FAQ</h2>
+            <div class="faq-item">
+                <h4>What is the difference between Free and PRO?</h4>
+                <p>Free lets you keep up to 4 tag sets and covers everyday work: adding, copying, randomizing and bulk-deleting tags. PRO removes the set limit and adds extra copy formats, Newest/Oldest sorting, QR transfer to your phone, Instagram lookup and an editable banned tags list. We recommend trying Free first to make sure TagRigger fits your workflow.</p>
+            </div>
+            <div class="faq-item">
+                <h4>How do I activate PRO?</h4>
+                <p>After purchase you receive a license key. Open TagRigger, click the PRO button or go to Settings, paste the key and click Activate. Activation works offline.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Is there a limit on tags per set?</h4>
+                <p>Yes, each set holds up to 30 hashtags in both Free and PRO.</p>
+            </div>
+            <div class="faq-item">
+                <h4>Can I get a refund?</h4>
+                <p>Yes, within 30 days of purchase. See our <a href="refund.html">Refund Policy</a>.</p>
+            </div>
+        </section>
+    </main>
+
     <footer>
         <div>
-            <a href="privacy.html">Privacy Policy</a> | 
-            <a href="terms.html">Terms of Service</a> | 
-            <a href="refund.html">Refund Policy</a> | 
+            <a href="privacy.html">Privacy Policy</a> |
+            <a href="terms.html">Terms of Service</a> |
+            <a href="refund.html">Refund Policy</a> |
             <a href="contact.html">Support</a>
         </div>
         <div class="footer-legal">
